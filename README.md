@@ -11,7 +11,7 @@ house ladder, up to 24 games per trial.
 
 ## Engine
 
-`main.py` (4,085 bytes) is the whole engine, standard library only,
+`main.py` (4,087 bytes) is the whole engine, standard library only,
 deterministic: a fixed node budget per move, never a clock, so a live
 trial and its replay agree move for move.
 
