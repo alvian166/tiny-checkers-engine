@@ -41,12 +41,12 @@ def f(b):
  m=M[0];a=(27200,20800,15200,10400)[(m>=300)+(m>=700)+(m>=1100)]
  n=sum(map(bool,b))
  return a*9//5 if n<=8 else a*7//5 if n<=12 else a
-L={};H={}
+L={};N={}
 def q(b,p,t,y):
  if p==t:return 1<<30
  m=J(p[0],p[1])
  if m>=0 and b[m]:return(1<<20)+300+100*(abs(b[m])==2)+len(p)
- return 1<<15 if p in L.get(y,[]) else H.get(p,0)
+ return 1<<15 if p in L.get(y,[]) else N.get(p,0)
 def a(b,p,h,e):
  q0=p[0];z=b[q0];t=[]
  h^=Z[z+2][q0];e-=V[z+2][q0];b[q0]=0
@@ -89,7 +89,7 @@ def n(b,s,d,al,be,y,h,e):
     m=J(p[0],p[1])
     if m<0 or b[m]==0:
      if p not in L.setdefault(y,[]):L[y].insert(0,p);del L[y][2:]
-     H[p]=H.get(p,0)+d*d
+     N[p]=N.get(p,0)+d*d
     break
   if O[0]>=B[0]:break
  g=2 if bs<=al else 1 if bs>=be else 0
