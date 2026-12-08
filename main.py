@@ -38,9 +38,9 @@ def w(b,s):
  return o
 T={};O=[0];B=[26000];M=[0]
 def f(b):
- m=M[0];a=(27200,20800,15200,10400)[(m>=300)+(m>=700)+(m>=1100)]
+ m=M[0];a=(16000,12000,9000,6000)[(m>=300)+(m>=700)+(m>=1100)]
  n=sum(map(bool,b))
- return a*9//5 if n<=8 else a*7//5 if n<=12 else a
+ return a*6//5 if n<=8 else a
 L={};N={}
 def q(b,p,t,y):
  if p==t:return 1<<30
